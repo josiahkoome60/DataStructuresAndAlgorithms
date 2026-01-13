@@ -1,0 +1,4 @@
+/home/josiah/Programs/C_code/Algorithms/Data Structures/Lists/Singly Linked Lists/Lists/CMakeFiles/singlyLinkedList.dir
+/home/josiah/Programs/C_code/Algorithms/Data Structures/Lists/Singly Linked Lists/Lists/CMakeFiles/app.dir
+/home/josiah/Programs/C_code/Algorithms/Data Structures/Lists/Singly Linked Lists/Lists/CMakeFiles/edit_cache.dir
+/home/josiah/Programs/C_code/Algorithms/Data Structures/Lists/Singly Linked Lists/Lists/CMakeFiles/rebuild_cache.dir

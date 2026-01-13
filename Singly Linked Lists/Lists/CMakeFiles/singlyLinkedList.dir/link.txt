@@ -1,0 +1,2 @@
+/usr/bin/ar qc libsinglyLinkedList.a CMakeFiles/singlyLinkedList.dir/singly_linked_list.c.o
+/usr/bin/ranlib libsinglyLinkedList.a

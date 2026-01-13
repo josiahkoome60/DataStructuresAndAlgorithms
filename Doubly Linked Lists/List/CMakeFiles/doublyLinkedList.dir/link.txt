@@ -1,0 +1,2 @@
+/usr/bin/ar qc libdoublyLinkedList.a CMakeFiles/doublyLinkedList.dir/doubly_linked_list.c.o
+/usr/bin/ranlib libdoublyLinkedList.a

@@ -1,0 +1,4 @@
+/home/josiah/Programs/C_code/Algorithms/Data Structures/Lists/Doubly Linked Lists/List/CMakeFiles/doublyLinkedList.dir
+/home/josiah/Programs/C_code/Algorithms/Data Structures/Lists/Doubly Linked Lists/List/CMakeFiles/app.dir
+/home/josiah/Programs/C_code/Algorithms/Data Structures/Lists/Doubly Linked Lists/List/CMakeFiles/edit_cache.dir
+/home/josiah/Programs/C_code/Algorithms/Data Structures/Lists/Doubly Linked Lists/List/CMakeFiles/rebuild_cache.dir
